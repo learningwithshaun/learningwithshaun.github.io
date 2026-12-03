@@ -104,17 +104,7 @@
 **AC:** Camera equipment is ready; editorial tasks are completed on time.
 - T12.1 Prepare and check camera equipment
 - T12.2 Complete editorial tasks
-- T12.3 Support on the day
-
-## Epic D — WIL Admin
-
-### US-13 · Placement documentation & final submission
-**As a** student, **I want** my logbook, reports and portfolio evidence up to date, **so that** I can submit complete WIL documentation.
-**AC:** Monthly reports and attendance registers submitted; logbook current; final presentation ready.
-- T13.1 Update the logbook weekly
-- T13.2 Complete monthly reports and registers
-- T13.3 Prepare the final presentation
-
+- T12.3 Support on the day.
 ---
 
 [← Back to portfolio](../README.md) · [Reflection](reflection.md)
