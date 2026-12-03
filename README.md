@@ -40,6 +40,18 @@ I also supported Vic3e's media work, including filming and editing a Lulem promo
   <em>Zuke documentation site landing page — designed and built with WordPress and Elementor.</em>
 </p>
 
+<p align="center">
+  <img
+    src="Screenshot 2026-12-03 105142.png"
+    alt="Lulem digital signage solution developed during my industry placement at Vic3e Media and Technology Solutions"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <em>Lulem digital signage solution developed during my industry placement at Vic3e Media and Technology Solutions.</em>
+</p>
+
 ## Technology Stack
 
 ### Documentation and Content
